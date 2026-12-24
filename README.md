@@ -1,5 +1,5 @@
 <h1 align="center">
-A Reliable Reading of LLMs' Internal Representation of Code Correctness
+Bayesian Linear Artificial Tomography
 </h1>
 
 <p align="center">
