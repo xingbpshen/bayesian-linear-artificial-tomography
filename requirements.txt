@@ -1,0 +1,7 @@
+# Python 3.12
+numpy==2.2.2
+scipy==1.15.1
+scikit-learn==1.6.1
+torch==2.5.1
+transformers==4.48.1
+matplotlib==3.10.1

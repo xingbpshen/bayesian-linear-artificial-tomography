@@ -1,0 +1,13 @@
+# Generated or downloaded
+/cache/
+/code-repe/
+/data/
+/results/
+/figures/
+
+# Python and system files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
