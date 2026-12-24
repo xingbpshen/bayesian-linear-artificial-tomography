@@ -10,7 +10,8 @@ A Reliable Reading of LLMs' Internal Representation of Code Correctness
 This repository contains the official implementation of the paper:
 > __A Reliable Reading of LLMs' Internal Representation of Code Correctness__  
 > [Xing Shen](https://xingbpshen.github.io), Jing Hu, Yifan Qin, [Verena Kantere](https://www.verenakantere.com), [Changjian Shui](https://cjshui.github.io)  
-> _AAAI 2027 Workshop on Multi-Objective and Multi-Task Optimization for Robust AI_
+> _AAAI 2027 Workshop on Multi-Objective and Multi-Task Optimization for Robust AI_, 2027  
+> __Paper (coming soon)__
 
 The appendix can be found [here](./assets/appendix.pdf).
 
