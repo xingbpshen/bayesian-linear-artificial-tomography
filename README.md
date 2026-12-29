@@ -3,6 +3,7 @@ Bayesian Linear Artificial Tomography
 </h1>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.41589"><img src="https://img.shields.io/badge/arXiv-2612.41589-b31b1b.svg" alt="arXiv"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.12-blue.svg" alt="Python Version"></a>
   <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.5.1-red.svg" alt="PyTorch Version"></a>
 </p>
