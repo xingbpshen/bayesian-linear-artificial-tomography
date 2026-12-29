@@ -92,6 +92,10 @@ Results are written to `results/` and figures to `figures/`.
 
 SelectLAT and SelectLAT+T are deterministic. BayesLAT approximates its predictive integral by Monte Carlo with 256 draws and a fixed seed, but the sign of an eigenvector used by the numpy sampler is not fixed, so repeated runs can differ slightly. In our reruns, the means in Tables 1 to 3 changed by at most 0.1 percentage points for accuracy and AURC and by at most 0.6 percentage points for coverage at 30% risk. In Figure 3, the accuracy on a single split changed by at most 0.8 percentage points, and the means, standard deviations, and worst-split accuracies changed by at most 0.2 percentage points.
 
+## Acknowledgments
+
+This work was supported in part by the Natural Sciences and Engineering Research Council of Canada, in part by the Digital Research Alliance of Canada, and in part by the Faculty of Engineering at the University of Ottawa. We also thank Professor Mehrdad Sabetzadeh for his course, Applications of NLP and ML in Software Engineering, which provided inspiration for this research.
+
 ## References
 
 Ribeiro, F., Spiess, C., Devanbu, P., & Nadi, S. (2026). On LLMs' internal representation of code correctness. In _Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering_, 1160–1172.
